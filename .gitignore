@@ -1,0 +1,7 @@
+chroma_db/
+.venv/
+__pycache__/
+*.pyc
+Local_LLM_RAG_Chatbot_Plan.pdf
+Local_LLM_RAG_Chatbot_Prompt.pdf
+
