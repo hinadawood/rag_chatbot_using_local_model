@@ -111,11 +111,9 @@ Type a question after `You:`. Type `exit` or `quit` to end (Ctrl+C or Ctrl+D at 
 
 | Type of test | Question |
 |---|---|
-| Known answer | `How much memory is left for the model on a 16 GB Mac Mini?` |
-| Follow-up (ask right after the first) | `And what about macOS itself?` |
+| Known answer | `Why is local AI useful?` |
+| Follow-up (ask right after the first) | `Can you elaborate more?` |
 | Not in the documents | `What is the capital of France?` |
-
-The documents say macOS keeps about 4 GB of 16 GB, which leaves 12 GB. 
 
 ## Reading the output
 
